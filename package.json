@@ -1,21 +1,14 @@
 {
-  "name": "my_first_repo_devops",
+  "name": "studenthub",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "StudentHub API",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/SANKETLADE/my_first_repo_DEVOPS.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/SANKETLADE/my_first_repo_DEVOPS/issues"
-  },
-  "homepage": "https://github.com/SANKETLADE/my_first_repo_DEVOPS#readme"
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "json2csv": "^6.0.0-alpha.2"
+  }
 }

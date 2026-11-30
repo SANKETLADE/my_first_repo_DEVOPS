@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1697960300000",
+    "name": "Jane Doe",
+    "course": "Computer Science",
+    "attendance": 92,
+    "marks": [
+      88,
+      94,
+      85
+    ],
+    "grade": "A"
+  },
+  {
+    "id": "1697960400000",
+    "name": "John Smith",
+    "course": "Mathematics",
+    "attendance": 78,
+    "marks": [
+      70,
+      72,
+      75
+    ],
+    "grade": "C"
+  }
+]
